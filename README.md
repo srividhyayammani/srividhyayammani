@@ -30,6 +30,10 @@ I build practical Python projects that turn data and machine-learning workflows 
 | [Healthcare Capstone](https://github.com/srividhyayammani/healthcare-capstone) | Educational healthcare analytics using Python, SQLite, SQL queries, and Streamlit. |
 | [Retail Sales Analysis](https://github.com/srividhyayammani/Retail_Sales_Analysis) | Rossmann retail data preparation, exploratory analysis, and store-sales summaries. |
 
+## GenAI portfolio application
+
+[AI Portfolio Assistant](https://github.com/srividhyayammani/AI-Portfolio-Assistant) — a Streamlit application with a Gemini-powered RAG assistant that answers questions from a curated portfolio knowledge base. The source code is available on GitHub; the app is not yet deployed as a public live website.
+
 ## Engineering focus
 
 - Build end-to-end machine-learning and GenAI applications.
