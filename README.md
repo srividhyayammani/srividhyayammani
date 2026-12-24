@@ -1,19 +1,25 @@
 # Hi, I'm Srividhya 👋
 
 **BCA, KL University · Expected graduation: 2027**  
-**Focus:** AI/ML Engineering · Data Science · Generative AI
+**Career focus:** AI/ML Engineering · Data Science · Generative AI
 
-I build practical Python projects that turn data and machine-learning workflows into understandable applications. I care about clean code, reproducible results, testing, and clear documentation.
+I build practical Python projects that turn data and machine-learning workflows into understandable applications. I focus on clean code, reproducible results, testing, and clear documentation.
 
 ## Technical skills
 
 - **Programming & data:** Python, SQL, Pandas, NumPy
-- **Data analysis & BI:** Data cleaning, EDA, data visualization, Matplotlib, Seaborn, Power BI
+- **Data analysis & BI:** Data cleaning, exploratory data analysis, Matplotlib, Seaborn, Power BI
 - **Machine learning:** Regression, classification, feature preprocessing, model evaluation, scikit-learn
-- **Deep learning:** Neural-network fundamentals, RNN, LSTM, GRU
-- **NLP & LLMs:** Text preprocessing, Word2Vec, Transformers, attention, embeddings, LLM fundamentals, prompt engineering
-- **Retrieval-Augmented Generation:** Document ingestion, chunking, embeddings, vector search, retrieval, re-ranking, and context assembly
+- **Deep learning fundamentals:** Neural networks, RNN, LSTM, GRU
+- **NLP fundamentals:** Text preprocessing, Word2Vec
 - **Apps & developer tools:** Streamlit, Git, GitHub
+
+## Currently learning
+
+- Transformers, attention mechanisms, and embeddings
+- LLM application development and prompt engineering
+- RAG pipelines: document ingestion, chunking, retrieval, re-ranking, and context assembly
+- LangChain and practical GenAI application development
 
 ## Featured projects
 
