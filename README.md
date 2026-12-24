@@ -1,35 +1,41 @@
 # Hi, I'm Srividhya 👋
 
-🎓 **BCA Student at KL University** | Expected graduation: **2027**  
-💡 Focused on **AI/ML Engineering, Data Science, and Generative AI**
+**BCA, KL University · Expected graduation: 2027**  
+**Career focus:** AI/ML Engineering · Data Science · Generative AI
 
-I enjoy turning data and practical problems into useful applications. I build hands-on projects and focus on writing, testing, documenting, and presenting code clearly.
+I build practical Python projects that turn data and machine-learning workflows into understandable applications. I focus on clean code, reproducible results, testing, and clear documentation.
 
 ## Technical skills
 
 - **Programming & data:** Python, SQL, Pandas, NumPy
-- **Data analysis & visualization:** EDA, data preprocessing, Matplotlib, Seaborn, Power BI
-- **Machine learning:** Regression, classification, feature engineering, model evaluation, scikit-learn
-- **Deep learning:** Neural network fundamentals, RNN, LSTM, and GRU
-- **NLP & Generative AI:** Text preprocessing, Word2Vec, Transformers, attention mechanism, embeddings, LLM fundamentals, prompt engineering, and RAG concepts/pipelines
-- **Apps & tools:** Streamlit, Git, GitHub
+- **Data analysis & BI:** Data cleaning, exploratory data analysis, Matplotlib, Seaborn, Power BI
+- **Machine learning:** Regression, classification, feature preprocessing, model evaluation, scikit-learn
+- **Deep learning fundamentals:** Neural networks, RNN, LSTM, GRU
+- **NLP fundamentals:** Text preprocessing, Word2Vec
+- **Apps & developer tools:** Streamlit, Git, GitHub
+
+## Currently learning
+
+- Transformers, attention mechanisms, and embeddings
+- LLM application development and prompt engineering
+- RAG pipelines: document ingestion, chunking, retrieval, re-ranking, and context assembly
+- LangChain and practical GenAI application development
 
 ## Featured projects
 
 | Project | What it demonstrates |
 |---|---|
-| [House Price Prediction](https://github.com/srividhyayammani/house-price-prediction) | A supervised machine-learning workflow for housing-price prediction, including preprocessing and model evaluation. |
-| [Healthcare Capstone](https://github.com/srividhyayammani/healthcare-capstone) | An educational healthcare analytics project using Python, SQLite, and Streamlit. |
-| [Retail Sales Analysis](https://github.com/srividhyayammani/Retail_Sales_Analysis) | Retail/store-sales data preparation, exploratory analysis, and business-oriented summaries. |
-| [AI Data Analysis](https://github.com/srividhyayammani/AI_Data_Analysis) | A Python-based data analysis project with reusable EDA utilities and a Streamlit dashboard. |
-| [Ecommerce Sales Analytics](https://github.com/srividhyayammani/Ecommerce_Sales_Analytics) | An e-commerce analytics project repository; implementation and reproducibility are still being improved. |
+| [House Price Prediction](https://github.com/srividhyayammani/house-price-prediction) | A scikit-learn regression workflow with preprocessing, model evaluation, and a Streamlit app. |
+| [AI Data Analysis](https://github.com/srividhyayammani/AI_Data_Analysis) | Python EDA utilities, data-quality checks, and a CSV-upload Streamlit dashboard. |
+| [Healthcare Capstone](https://github.com/srividhyayammani/healthcare-capstone) | Educational healthcare analytics using Python, SQLite, SQL queries, and Streamlit. |
+| [Retail Sales Analysis](https://github.com/srividhyayammani/Retail_Sales_Analysis) | Rossmann retail data preparation, exploratory analysis, and store-sales summaries. |
 
-## Current goals
+## Engineering focus
 
-- Build end-to-end AI/ML and GenAI applications that demonstrate practical problem-solving.
-- Strengthen RAG application development and integration of LLMs with data sources.
-- Improve software engineering practices: testing, APIs, deployment, and documentation.
-- Prepare for an AI/ML or Data Science internship.
+- Build end-to-end machine-learning and GenAI applications.
+- Strengthen RAG implementation and LLM integration with external data.
+- Improve software engineering practices through testing, APIs, deployment, and maintainable project structure.
+- Prepare for AI/ML Engineer and Data Science internship opportunities.
 
 ## Connect
 
@@ -37,4 +43,4 @@ I enjoy turning data and practical problems into useful applications. I build ha
 
 ---
 
-*I value continuous improvement, honest project results, and code that others can understand and reproduce.*
+*I value practical learning, honest results, and projects that others can understand and reproduce.*
