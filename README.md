@@ -1,17 +1,18 @@
 # Hi, I'm Srividhya 👋
 
 🎓 **BCA Student at KL University** | Expected graduation: **2027**  
-💡 Interested in **AI/ML Engineering, Data Science, and Generative AI**
+💡 Focused on **AI/ML Engineering, Data Science, and Generative AI**
 
-I enjoy turning data and practical problems into useful applications. I'm building my skills through hands-on projects and continuously improving how I write, test, document, and present code.
+I enjoy turning data and practical problems into useful applications. I build hands-on projects and focus on writing, testing, documenting, and presenting code clearly.
 
-## What I'm working with
+## Technical skills
 
 - **Programming & data:** Python, SQL, Pandas, NumPy
-- **Data visualization:** Matplotlib, Seaborn, Power BI
-- **Machine learning:** scikit-learn, regression, classification, model evaluation
+- **Data analysis & visualization:** EDA, data preprocessing, Matplotlib, Seaborn, Power BI
+- **Machine learning:** Regression, classification, feature engineering, model evaluation, scikit-learn
+- **Deep learning:** Neural network fundamentals, RNN, LSTM, and GRU
+- **NLP & Generative AI:** Text preprocessing, Word2Vec, Transformers, attention mechanism, embeddings, LLM fundamentals, prompt engineering, and RAG concepts/pipelines
 - **Apps & tools:** Streamlit, Git, GitHub
-- **Currently learning:** Deep Learning, NLP, Transformers, LLMs, RAG, and Generative AI
 
 ## Featured projects
 
@@ -25,9 +26,9 @@ I enjoy turning data and practical problems into useful applications. I'm buildi
 
 ## Current goals
 
-- Strengthen Python, SQL, statistics, and machine-learning fundamentals.
-- Build end-to-end projects that are reproducible, tested, and clearly documented.
-- Develop practical experience with NLP, LLMs, and RAG.
+- Build end-to-end AI/ML and GenAI applications that demonstrate practical problem-solving.
+- Strengthen RAG application development and integration of LLMs with data sources.
+- Improve software engineering practices: testing, APIs, deployment, and documentation.
 - Prepare for an AI/ML or Data Science internship.
 
 ## Connect
@@ -36,4 +37,4 @@ I enjoy turning data and practical problems into useful applications. I'm buildi
 
 ---
 
-*I value steady learning, honest project results, and code that others can understand and reproduce.*
+*I value continuous improvement, honest project results, and code that others can understand and reproduce.*
